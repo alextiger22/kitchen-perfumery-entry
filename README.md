@@ -6,7 +6,7 @@
 
 Bounty: [Kitchen Perfumery: Inspired-by Bleu de Chanel Perfume Recipe](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
 
-One short DIY perfume recipe in grams (balanced 30 g batch), written to `/output/entry.txt`.
+One short DIY perfume recipe in grams (fresh-citrus 30 g batch), written to `/output/entry.txt`.
 
 ## Run it
 
